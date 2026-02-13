@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "highlight.js/styles/github-dark-dimmed.min.css";
 
 @theme {
   --color-bg: #0a0e27;
